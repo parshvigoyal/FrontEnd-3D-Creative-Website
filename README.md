@@ -1,84 +1,52 @@
-# 🌐 Frontend 3D Website
+# 🌐 Frontend 3D Creative Website
 
 **▶ Try it live:** [parshvigoyal.github.io/FrontEnd-3D-Creative-Website](https://parshvigoyal.github.io/FrontEnd-3D-Creative-Website/)
 
-
-An interactive and visually appealing **3D frontend website** built using **HTML, CSS, and Spline 3D integration**.  
-This project focuses on creating a modern user interface with smooth design elements, responsive layout, and immersive 3D visuals.
+A dark landing page for a made-up "Email for developers" product, built with **HTML and CSS**, an interactive **Spline 3D** robot, and scroll and load animations from **AOS** (Animate On Scroll).
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
-- ✨ Modern and clean UI design
-- 🎨 Responsive webpage layout
-- 🧩 Integrated 3D object using Spline
-- ⚡ Smooth frontend styling and animations
-- 📱 User-friendly interface
-- 🌈 Gradient and visual effects
-
----
-
-## 🛠️ Technologies Used
-
-- **HTML5** – Structure of the website
-- **CSS3** – Styling and layout design
-- **Spline 3D** – Interactive 3D object integration
+- 🤖 Interactive 3D robot embedded with the Spline viewer web component
+- 🌈 Gradient glow with a blurred light layer behind the hero
+- 🎬 Header, headline and buttons fade and zoom in with AOS
+- 🧭 Navigation bar with logo, links and a sign-in button
+- 🎨 Gradient-bordered tag and call-to-action buttons
 
 ---
 
-## 💡 Project Overview
+## 🛠 Tech Stack
 
-This project demonstrates how modern frontend technologies can be combined with interactive 3D design to create engaging web experiences.  
-
-The website uses:
-- HTML for webpage structure
-- CSS for styling and responsiveness
-- Spline for embedding interactive 3D elements
-
-The goal of this project is to improve user interaction and provide a visually immersive browsing experience.
+- **HTML5** – page structure
+- **CSS3** – layout, gradients and glow effects
+- **Spline** – the 3D scene, through `@splinetool/viewer`
+- **AOS** – scroll and load animations (loaded from a CDN)
 
 ---
 
-## ▶️ How to Run the Project
+## 🗂 Project structure
 
-1. Download or clone the repository
-2. Open the project folder
-3. Run `index.html` in your browser
+```
+index.html     the landing page, Spline viewer and AOS setup
+style.css      layout, gradients and effects
+gradient.png   background light for the hero
+```
 
----
+## ▶️ Run it locally
 
-## 📸 Preview
-
-The project contains:
-- Modern landing page design
-- Gradient visual effects
-- Interactive 3D integration
-- Responsive frontend layout
+Download or clone the repo and open `index.html` in your browser. The 3D scene and animations load from the internet, so you need to be online.
 
 ---
 
-## 🔮 Future Improvements
+## 🔮 Ideas for later
 
-- Add JavaScript interactions
-- Improve animations and transitions
-- Add dark/light theme toggle
-- Enhance responsiveness for all devices
+- Make the layout fully responsive on small phones
+- Add a light theme
+- Turn the links into real sections
 
 ---
 
 ## 👩‍💻 Author
 
-**Parshvi Goyal**
-
----
-
-## 🔗 GitHub Profile
-
-https://github.com/parshvigoyal/FrontEnd-3D-Creative-Website
-
----
-
-## ⭐ Support
-
-If you like this project, feel free to ⭐ the repository and share your feedback.
+**Parshvi Goyal** · [Portfolio](https://parshvigoyal.github.io/parshvi-portfolio/) · [GitHub](https://github.com/parshvigoyal)
